@@ -1,13 +1,13 @@
 {
-  "retrieved_at": "2026-12-01T06:02:09.952010+00:00",
+  "retrieved_at": "2026-12-16T11:54:16.385021+00:00",
   "schema_version": 1,
   "sources": [
     {
       "authority": "Federal Aviation Administration",
       "content_type": "text/html",
-      "evidence_path": "raw/objects/baa4519f3d1c3e1c06ea96ce45923affbc58b485c9db642aeda70e2a6845ac19.html",
-      "sha256": "baa4519f3d1c3e1c06ea96ce45923affbc58b485c9db642aeda70e2a6845ac19",
-      "size_bytes": 145255,
+      "evidence_path": "raw/objects/d05d6079b371d314daeaa8348279ce0876f848d70da05db2eeb1543bd9f2b353.html",
+      "sha256": "d05d6079b371d314daeaa8348279ce0876f848d70da05db2eeb1543bd9f2b353",
+      "size_bytes": 144731,
       "source_id": "faa-part135-package-delivery",
       "source_url": "https://www.faa.gov/uas/advanced_operations/package_delivery_drone",
       "verified_markers": [
@@ -28,9 +28,9 @@
     {
       "authority": "Wing Aviation LLC",
       "content_type": "text/html",
-      "evidence_path": "raw/objects/f9b7e6fb9581e598e4c4e41560b932d7ca249135cf8cb0663b17170a743028c6.html",
-      "sha256": "f9b7e6fb9581e598e4c4e41560b932d7ca249135cf8cb0663b17170a743028c6",
-      "size_bytes": 402159,
+      "evidence_path": "raw/objects/13fcc496d3ca2c89d77c6d59939e0727e8e5ff07e83192093dd841c911b52835.html",
+      "sha256": "13fcc496d3ca2c89d77c6d59939e0727e8e5ff07e83192093dd841c911b52835",
+      "size_bytes": 414719,
       "source_id": "wing-christiansburg-commercial-start-2019",
       "source_url": "https://wing.com/news/wing-launches-americas-first-commercial",
       "verified_markers": [
@@ -43,9 +43,9 @@
     {
       "authority": "Federal Aviation Administration",
       "content_type": "text/html",
-      "evidence_path": "raw/objects/5035175961545ca80ae80c01557383280509fe231d7066f87f239b4c95fcef46.html",
-      "sha256": "5035175961545ca80ae80c01557383280509fe231d7066f87f239b4c95fcef46",
-      "size_bytes": 130566,
+      "evidence_path": "raw/objects/4978ef8290e67ecf04ce04c0dacdf6f1818cd79dcc0a53c23425b2e70ea3ef7e.html",
+      "sha256": "4978ef8290e67ecf04ce04c0dacdf6f1818cd79dcc0a53c23425b2e70ea3ef7e",
+      "size_bytes": 130042,
       "source_id": "faa-ipa-causey-operations",
       "source_url": "https://www.faa.gov/uas/programs_partnerships/ipa",
       "verified_markers": [
@@ -58,9 +58,9 @@
     {
       "authority": "DoorDash",
       "content_type": "text/html",
-      "evidence_path": "raw/objects/25bc09174dd7dabe576e1a4889eb053181e48d5540fbc991c344defe34a81b9e.html",
-      "sha256": "25bc09174dd7dabe576e1a4889eb053181e48d5540fbc991c344defe34a81b9e",
-      "size_bytes": 409075,
+      "evidence_path": "raw/objects/b0f06d499819d49b5fd3d65da87d349b6f7e8a7d23755b63655150385c65a9f0.html",
+      "sha256": "b0f06d499819d49b5fd3d65da87d349b6f7e8a7d23755b63655150385c65a9f0",
+      "size_bytes": 409490,
       "source_id": "doordash-air-part135-2026",
       "source_url": "https://about.doordash.com/en-us/news/doordash-air",
       "verified_markers": [
@@ -73,9 +73,9 @@
     {
       "authority": "Federal Aviation Administration",
       "content_type": "text/html",
-      "evidence_path": "raw/objects/ebf2ade73257e2bb43d00092866f61093155f44cc09509bcff0769b763c2194c.html",
-      "sha256": "ebf2ade73257e2bb43d00092866f61093155f44cc09509bcff0769b763c2194c",
-      "size_bytes": 211777,
+      "evidence_path": "raw/objects/e1919d3be50c1a72afb10dcc6e65b55a9b06fd78aa9af7908c8d6e7ccd053be0.html",
+      "sha256": "e1919d3be50c1a72afb10dcc6e65b55a9b06fd78aa9af7908c8d6e7ccd053be0",
+      "size_bytes": 211321,
       "source_id": "faa-nepa-drone-operations",
       "source_url": "https://www.faa.gov/uas/advanced_operations/nepa_and_drones",
       "verified_markers": [
@@ -92,9 +92,9 @@
     {
       "authority": "DroneUp",
       "content_type": "text/html",
-      "evidence_path": "raw/objects/f62545f17760c3b81673746d8d6b0b3e5186d3516dce3d261dcfb21020955e13.html",
-      "sha256": "f62545f17760c3b81673746d8d6b0b3e5186d3516dce3d261dcfb21020955e13",
-      "size_bytes": 445028,
+      "evidence_path": "raw/objects/323870cd007997afd92b9bbdeeead66f16e78da9110be03b6aebaf896007d734.html",
+      "sha256": "323870cd007997afd92b9bbdeeead66f16e78da9110be03b6aebaf896007d734",
+      "size_bytes": 291554,
       "source_id": "droneup-capacity-test-2024",
       "source_url": "https://www.droneup.com/news/droneup-achieves-500-deliveries-per-day",
       "verified_markers": [
@@ -107,9 +107,9 @@
     {
       "authority": "Wing Aviation LLC",
       "content_type": "text/html",
-      "evidence_path": "raw/objects/765925906909d48b721141a0f446d5952a1f50233c2884c41683305dfdad1801.html",
-      "sha256": "765925906909d48b721141a0f446d5952a1f50233c2884c41683305dfdad1801",
-      "size_bytes": 400132,
+      "evidence_path": "raw/objects/3436fcfbb94d3d0f6405c2122cc1596cca555aa2fbf68aa9a82d1c6c44310df3.html",
+      "sha256": "3436fcfbb94d3d0f6405c2122cc1596cca555aa2fbf68aa9a82d1c6c44310df3",
+      "size_bytes": 412216,
       "source_id": "wing-commercial-scale-2026",
       "source_url": "https://wing.com/news/wing-and-walmart-seven-new-markets-drone-delivery",
       "verified_markers": [
@@ -123,9 +123,9 @@
     {
       "authority": "Wing Aviation LLC",
       "content_type": "text/html",
-      "evidence_path": "raw/objects/c7dd0e58ddd767f22b2749578afaad78f19412230ee603880b4771fd6d3a6483.html",
-      "sha256": "c7dd0e58ddd767f22b2749578afaad78f19412230ee603880b4771fd6d3a6483",
-      "size_bytes": 382194,
+      "evidence_path": "raw/objects/70454917902a95fb812d980bc5580a4dcb6416419f5bcf36f9a59878c8e8f233.html",
+      "sha256": "70454917902a95fb812d980bc5580a4dcb6416419f5bcf36f9a59878c8e8f233",
+      "size_bytes": 398404,
       "source_id": "wing-dfw-commercial-start-2022",
       "source_url": "https://wing.com/news/wing-celebrates-3-years-of-drone-delivery-in-dfw",
       "verified_markers": [
@@ -138,9 +138,9 @@
     {
       "authority": "Wing Aviation LLC",
       "content_type": "text/html",
-      "evidence_path": "raw/objects/c251d00795f5477dec84c98abc0456ef403a94172f692640ef57eed6ec14a421.html",
-      "sha256": "c251d00795f5477dec84c98abc0456ef403a94172f692640ef57eed6ec14a421",
-      "size_bytes": 401785,
+      "evidence_path": "raw/objects/05aac5b0fe53fc0a969ff014f700b00964bbae3c428b001f26f02ced01e4d285.html",
+      "sha256": "05aac5b0fe53fc0a969ff014f700b00964bbae3c428b001f26f02ced01e4d285",
+      "size_bytes": 413784,
       "source_id": "wing-atlanta-commercial-start-2025",
       "source_url": "https://wing.com/news/wing-walmart-metro-atlanta-drone-delivery-launch",
       "verified_markers": [
@@ -153,9 +153,9 @@
     {
       "authority": "Wing Aviation LLC",
       "content_type": "text/html",
-      "evidence_path": "raw/objects/fd656108d7c3bd999acb3ccbdd52213abd0969d6b31e9d5b4f0f29ce5088f399.html",
-      "sha256": "fd656108d7c3bd999acb3ccbdd52213abd0969d6b31e9d5b4f0f29ce5088f399",
-      "size_bytes": 385534,
+      "evidence_path": "raw/objects/c4d046c7de71f0aac803661f9af43e16203f9f73624ab6181842f7669b748a50.html",
+      "sha256": "c4d046c7de71f0aac803661f9af43e16203f9f73624ab6181842f7669b748a50",
+      "size_bytes": 400839,
       "source_id": "wing-charlotte-papa-johns-commercial-pilot-2026",
       "source_url": "https://wing.com/news/wing-papa-johns-fresh-hot-drone-deliveries",
       "verified_markers": [
@@ -168,9 +168,9 @@
     {
       "authority": "Wing Aviation LLC",
       "content_type": "text/html",
-      "evidence_path": "raw/objects/7e0049f7bc23fb284609b1f17c3dac41956c67a590f78ee675ae4fe13fbc607c.html",
-      "sha256": "7e0049f7bc23fb284609b1f17c3dac41956c67a590f78ee675ae4fe13fbc607c",
-      "size_bytes": 399371,
+      "evidence_path": "raw/objects/99e60cd605a41402b1b73c2e6319e0ad66271b047cfd37b82974977926acf921.html",
+      "sha256": "99e60cd605a41402b1b73c2e6319e0ad66271b047cfd37b82974977926acf921",
+      "size_bytes": 412058,
       "source_id": "wing-houston-commercial-start-2026",
       "source_url": "https://wing.com/news/greater-houston-kicks-off-walmart-wing-expansion-year",
       "verified_markers": [
@@ -183,9 +183,9 @@
     {
       "authority": "Zipline",
       "content_type": "text/html",
-      "evidence_path": "raw/objects/079580255c1d7a05ed3f8179626a9ed20888f1ec5256e6e8146a0728db120278.html",
-      "sha256": "079580255c1d7a05ed3f8179626a9ed20888f1ec5256e6e8146a0728db120278",
-      "size_bytes": 99555,
+      "evidence_path": "raw/objects/4ead5b9a5ea196dcd1ca92efd84a1f0975354159d5aa1e01254e3ac6882619e1.html",
+      "sha256": "4ead5b9a5ea196dcd1ca92efd84a1f0975354159d5aa1e01254e3ac6882619e1",
+      "size_bytes": 100871,
       "source_id": "zipline-commercial-scale-2026",
       "source_url": "https://www.zipline.com/newsroom/zipline-accelerates-u-s-growth-with-13x-marketplace-expansion-new-leadership-hires-and-launches-in-austin-and-cleveland",
       "verified_markers": [
@@ -198,8 +198,8 @@
     {
       "authority": "Uber Technologies, Inc.",
       "content_type": "text/html",
-      "evidence_path": "raw/objects/3a1fda388c5b4afd32f3ddc04fe6b8b8950849d64ebd82caa2736e589251fffd.html",
-      "sha256": "3a1fda388c5b4afd32f3ddc04fe6b8b8950849d64ebd82caa2736e589251fffd",
+      "evidence_path": "raw/objects/138ee20189099f6450c6991111b307b5cb4467237a203ebcc93f82b10a80fc6d.html",
+      "sha256": "138ee20189099f6450c6991111b307b5cb4467237a203ebcc93f82b10a80fc6d",
       "size_bytes": 73872,
       "source_id": "uber-zipline-partnership-2026",
       "source_url": "https://investor.uber.com/news-events/news/press-release-details/2026/Uber-and-Zipline-Partner-to-Bring-Drone-Delivery-to-Millions-of-Americans/default.aspx",
@@ -244,8 +244,8 @@
     {
       "authority": "Gatik",
       "content_type": "text/html",
-      "evidence_path": "raw/objects/47bc1056aeafc4c5f0d857d73d6febb33bb3899a618b4b3dd7cc0902819cd589.html",
-      "sha256": "47bc1056aeafc4c5f0d857d73d6febb33bb3899a618b4b3dd7cc0902819cd589",
+      "evidence_path": "raw/objects/e9a5b87ba57ae085dc64ee1056d3ca3d0fb76ad524f2f40d4c9ed79825b8fe31.html",
+      "sha256": "e9a5b87ba57ae085dc64ee1056d3ca3d0fb76ad524f2f40d4c9ed79825b8fe31",
       "size_bytes": 92457,
       "source_id": "gatik-2026-scale",
       "source_url": "https://archive.gatik.ai/news/press-releases/gatik-becomes-first-us-company-to-operate-fully-driverless-trucks-at-scale-for-commercial-deliveries/",
@@ -262,8 +262,8 @@
     {
       "authority": "Gatik",
       "content_type": "text/html",
-      "evidence_path": "raw/objects/293cd3af3599377d560989941a5fa81aabda0195d040b2c2fe347f4c10922cec.html",
-      "sha256": "293cd3af3599377d560989941a5fa81aabda0195d040b2c2fe347f4c10922cec",
+      "evidence_path": "raw/objects/a24d7f60b1151e41f9f1c597c6f5e11a40d5fe3599d705ec89a72d38d40eeff3.html",
+      "sha256": "a24d7f60b1151e41f9f1c597c6f5e11a40d5fe3599d705ec89a72d38d40eeff3",
       "size_bytes": 92374,
       "source_id": "gatik-2026-08-25-scale",
       "source_url": "https://archive.gatik.ai/news/coverage/gatik-raises-200-million-series-d-led-by-qia-and-kdt-as-demand-for-driverless-commercial-freight-accelerates/",
@@ -278,154 +278,154 @@
     {
       "authority": "Gatik",
       "content_type": "text/html",
-      "evidence_path": "raw/objects/50eb438fff44ee8460c70aae53076dd860646b00489f5b3486f629304d729b46.html",
-      "sha256": "50eb438fff44ee8460c70aae53076dd860646b00489f5b3486f629304d729b46",
-      "size_bytes": 68680,
+      "evidence_path": "raw/objects/9c374d1d093eaddc74e238780bf3bb1e6aa1c33849c0581ed96489799b494ab9.html",
+      "sha256": "9c374d1d093eaddc74e238780bf3bb1e6aa1c33849c0581ed96489799b494ab9",
+      "size_bytes": 67222,
       "source_id": "gatik-live-operations",
       "source_url": "https://www.gatik.ai/",
       "structured_data": {
         "displayed_row_count": 17,
         "displayed_rows_complete": false,
         "displayed_status_counts": {
-          "Completed": 15,
-          "On Time": 1,
-          "Ready": 1
+          "Completed": 13,
+          "On Time": 2,
+          "Ready": 2
         },
         "records": [
           {
-            "driving_time": "0:40 hrs",
-            "end_time": "10:04 AM",
-            "start_time": "9:27 AM",
+            "driving_time": "0:50 hrs",
+            "end_time": "3:10 PM",
+            "start_time": "2:00 PM",
             "status": "Completed",
             "stops": "Completed",
             "truck_label": "G-001A"
           },
           {
-            "driving_time": "0:28 hrs",
-            "end_time": "10:14 AM",
-            "start_time": "9:32 AM",
+            "driving_time": "0:40 hrs",
+            "end_time": "2:39 PM",
+            "start_time": "2:01 PM",
             "status": "Completed",
             "stops": "Completed",
             "truck_label": "G-002A"
           },
           {
-            "driving_time": "0:54 hrs",
-            "end_time": "10:50 AM",
-            "start_time": "9:46 AM",
+            "driving_time": "0:08 hrs",
+            "end_time": "2:29 PM",
+            "start_time": "2:09 PM",
             "status": "Completed",
             "stops": "Completed",
             "truck_label": "G-003A"
           },
           {
-            "driving_time": "0:56 hrs",
-            "end_time": "10:36 AM",
-            "start_time": "9:52 AM",
+            "driving_time": "0:50 hrs",
+            "end_time": "3:50 PM",
+            "start_time": "2:40 PM",
             "status": "Completed",
             "stops": "Completed",
             "truck_label": "G-004A"
           },
           {
-            "driving_time": "0:56 hrs",
-            "end_time": "10:35 AM",
-            "start_time": "9:53 AM",
+            "driving_time": "0:24 hrs",
+            "end_time": "3:08 PM",
+            "start_time": "2:40 PM",
             "status": "Completed",
             "stops": "Completed",
             "truck_label": "G-005A"
           },
           {
             "driving_time": "0:50 hrs",
-            "end_time": "11:05 AM",
-            "start_time": "9:55 AM",
+            "end_time": "4:20 PM",
+            "start_time": "3:10 PM",
             "status": "Completed",
             "stops": "Completed",
             "truck_label": "G-006A"
           },
           {
-            "driving_time": "0:48 hrs",
-            "end_time": "11:06 AM",
-            "start_time": "10:03 AM",
+            "driving_time": "0:50 hrs",
+            "end_time": "5:05 PM",
+            "start_time": "3:55 PM",
             "status": "Completed",
             "stops": "Completed",
             "truck_label": "G-007A"
           },
           {
-            "driving_time": "0:44 hrs",
-            "end_time": "11:37 AM",
-            "start_time": "10:41 AM",
-            "status": "Completed",
-            "stops": "Completed",
+            "driving_time": "0:50 hrs",
+            "end_time": "6:00 PM",
+            "start_time": "4:50 PM",
+            "status": "On Time",
+            "stops": "Driving",
             "truck_label": "G-008A"
           },
           {
-            "driving_time": "0:40 hrs",
-            "end_time": "11:29 AM",
-            "start_time": "10:52 AM",
+            "driving_time": "0:50 hrs",
+            "end_time": "6:50 PM",
+            "start_time": "5:40 PM",
             "status": "Completed",
             "stops": "Completed",
             "truck_label": "G-009A"
           },
           {
-            "driving_time": "0:08 hrs",
-            "end_time": "11:12 AM",
-            "start_time": "10:54 AM",
+            "driving_time": "0:50 hrs",
+            "end_time": "7:35 PM",
+            "start_time": "6:25 PM",
             "status": "Completed",
             "stops": "Completed",
             "truck_label": "G-010A"
           },
           {
-            "driving_time": "1:05 hrs",
-            "end_time": "1:10 PM",
-            "start_time": "11:00 AM",
+            "driving_time": "0:50 hrs",
+            "end_time": "8:20 PM",
+            "start_time": "7:10 PM",
             "status": "Ready",
             "stops": "Parked",
             "truck_label": "G-011A"
           },
           {
             "driving_time": "0:50 hrs",
-            "end_time": "12:25 PM",
-            "start_time": "11:15 AM",
-            "status": "On Time",
-            "stops": "Loading",
+            "end_time": "8:20 PM",
+            "start_time": "7:10 PM",
+            "status": "Completed",
+            "stops": "Completed",
             "truck_label": "G-012A"
           },
           {
-            "driving_time": "2:16 hrs",
-            "end_time": "1:06 PM",
-            "start_time": "11:22 AM",
+            "driving_time": "0:55 hrs",
+            "end_time": "9:45 PM",
+            "start_time": "8:35 PM",
             "status": "Completed",
             "stops": "Completed",
             "truck_label": "G-013A"
           },
           {
-            "driving_time": "2:14 hrs",
-            "end_time": "1:07 PM",
-            "start_time": "11:30 AM",
+            "driving_time": "0:55 hrs",
+            "end_time": "10:30 PM",
+            "start_time": "9:20 PM",
             "status": "Completed",
             "stops": "Completed",
             "truck_label": "G-014A"
           },
           {
-            "driving_time": "1:27 hrs",
-            "end_time": "12:48 PM",
-            "start_time": "11:30 AM",
+            "driving_time": "0:55 hrs",
+            "end_time": "11:05 PM",
+            "start_time": "9:55 PM",
             "status": "Completed",
             "stops": "Completed",
             "truck_label": "G-015A"
           },
           {
-            "driving_time": "1:14 hrs",
-            "end_time": "12:47 PM",
-            "start_time": "11:37 AM",
-            "status": "Completed",
-            "stops": "Completed",
+            "driving_time": "10:30 hrs",
+            "end_time": "6:15 AM",
+            "start_time": "11:30 PM",
+            "status": "Ready",
+            "stops": "Parked",
             "truck_label": "G-016A"
           },
           {
-            "driving_time": "0:50 hrs",
-            "end_time": "12:50 PM",
-            "start_time": "11:40 AM",
-            "status": "Completed",
-            "stops": "Completed",
+            "driving_time": "6:18 hrs",
+            "end_time": "8:08 AM",
+            "start_time": "11:36 PM",
+            "status": "On Time",
+            "stops": "Unloading",
             "truck_label": "G-017A"
           }
         ],
@@ -450,9 +450,9 @@
     {
       "authority": "Kodiak AI, Inc. / Atlas Energy Solutions Inc.",
       "content_type": "text/html",
-      "evidence_path": "raw/objects/b779ba49eb3c87513bfd6ee1eb79fca80624e3149c1bd210e19b6967b066648a.html",
-      "sha256": "b779ba49eb3c87513bfd6ee1eb79fca80624e3149c1bd210e19b6967b066648a",
-      "size_bytes": 154856,
+      "evidence_path": "raw/objects/91b2d1d3dad714c182864131468600a046381bd5582c0043f0d9a2b575133789.html",
+      "sha256": "91b2d1d3dad714c182864131468600a046381bd5582c0043f0d9a2b575133789",
+      "size_bytes": 178612,
       "source_id": "kodiak-atlas-commercial-start-2025",
       "source_url": "https://kodiak.ai/news/kodiak-delivers-customer-owned-autonomous-robotrucks-to-atlas",
       "verified_markers": [
@@ -465,9 +465,9 @@
     {
       "authority": "Kodiak AI",
       "content_type": "text/html",
-      "evidence_path": "raw/objects/1e9d6e705227bba9c1d979b81ce84e67b99887e68c39dfca0411754c26c7be98.html",
-      "sha256": "1e9d6e705227bba9c1d979b81ce84e67b99887e68c39dfca0411754c26c7be98",
-      "size_bytes": 124759,
+      "evidence_path": "raw/objects/e6c930af6ee2dad8487118ea7c0b8588175b80ac8b2132357273ecc108893f93.html",
+      "sha256": "e6c930af6ee2dad8487118ea7c0b8588175b80ac8b2132357273ecc108893f93",
+      "size_bytes": 156034,
       "source_id": "kodiak-2025-commercial",
       "source_url": "https://kodiak.ai/news/kodiak-delivers-two-additional-driverless-trucks",
       "verified_markers": [
@@ -483,9 +483,9 @@
     {
       "authority": "Kodiak AI, Inc.",
       "content_type": "text/html",
-      "evidence_path": "raw/objects/a5dcf85ceb16fa827970a879cd018fc0169a89e52938b84fe556921dc43bb551.html",
-      "sha256": "a5dcf85ceb16fa827970a879cd018fc0169a89e52938b84fe556921dc43bb551",
-      "size_bytes": 186085,
+      "evidence_path": "raw/objects/147bbe0379599b2379854d5b549f3a522b0377ea50288fe983f978b783089cd7.html",
+      "sha256": "147bbe0379599b2379854d5b549f3a522b0377ea50288fe983f978b783089cd7",
+      "size_bytes": 185906,
       "source_id": "kodiak-q1-2026",
       "source_url": "https://investors.kodiak.ai/news-releases/news-release-details/kodiak-ai-reports-first-quarter-2026-results-announces-100",
       "verified_markers": [
@@ -499,9 +499,9 @@
     {
       "authority": "Kodiak AI, Inc.",
       "content_type": "text/html",
-      "evidence_path": "raw/objects/f74a88e2d00ed9e66cc11374707b1888f856f771303eeb33e4e9fd389e2da2e3.html",
-      "sha256": "f74a88e2d00ed9e66cc11374707b1888f856f771303eeb33e4e9fd389e2da2e3",
-      "size_bytes": 135392,
+      "evidence_path": "raw/objects/0583d48b053ce84401b3c3f914f319d172780bb0fed3ed9b380a164eff35df97.html",
+      "sha256": "0583d48b053ce84401b3c3f914f319d172780bb0fed3ed9b380a164eff35df97",
+      "size_bytes": 164617,
       "source_id": "kodiak-roehl-commercial-2026",
       "source_url": "https://kodiak.ai/news/roehl-transport-autonomous-freight",
       "verified_markers": [
@@ -514,9 +514,9 @@
     {
       "authority": "Kodiak AI, Inc.",
       "content_type": "text/html",
-      "evidence_path": "raw/objects/b4d0d6690f5d902bcb662ffe1d0a4a9b38de18cc91e1f901280acc417310f6be.html",
-      "sha256": "b4d0d6690f5d902bcb662ffe1d0a4a9b38de18cc91e1f901280acc417310f6be",
-      "size_bytes": 239779,
+      "evidence_path": "raw/objects/f42b63847debd211c73fb3ed14309e3b43724004e4612f710a94131b2acf69aa.html",
+      "sha256": "f42b63847debd211c73fb3ed14309e3b43724004e4612f710a94131b2acf69aa",
+      "size_bytes": 239600,
       "source_id": "kodiak-q2-2026",
       "source_url": "https://investors.kodiak.ai/news-releases/news-release-details/kodiak-ai-reports-second-quarter-2026-results-and-advances",
       "verified_markers": [
@@ -533,9 +533,9 @@
     {
       "authority": "Kodiak AI, Inc. / Atlas Energy Solutions Inc.",
       "content_type": "text/html",
-      "evidence_path": "raw/objects/5d12f8e4ad462665787b38e597c78bfe8fe1337359421dd22c73ef72fc27aecd.html",
-      "sha256": "5d12f8e4ad462665787b38e597c78bfe8fe1337359421dd22c73ef72fc27aecd",
-      "size_bytes": 47250,
+      "evidence_path": "raw/objects/6720b360deebcf7991ddcb10565875e67aaa41e0d1d9f0b33f7ab98b613a806b.html",
+      "sha256": "6720b360deebcf7991ddcb10565875e67aaa41e0d1d9f0b33f7ab98b613a806b",
+      "size_bytes": 47071,
       "source_id": "kodiak-atlas-expansion-2026",
       "source_url": "https://investors.kodiak.ai/news-releases/news-release-details/atlas-energy-solutions-expands-ai-enabled-digital-transformation",
       "verified_markers": [
@@ -557,9 +557,9 @@
     {
       "authority": "Kodiak AI, Inc.",
       "content_type": "text/html",
-      "evidence_path": "raw/objects/2d1f273167848e043bff32d64c329cf84c4790146ed41cf63f009dc569068c10.html",
-      "sha256": "2d1f273167848e043bff32d64c329cf84c4790146ed41cf63f009dc569068c10",
-      "size_bytes": 45341,
+      "evidence_path": "raw/objects/0c905b36dc5256080b4c2761f92847d1ea0d0fc2327f1bd3d355fdacd3a1054a.html",
+      "sha256": "0c905b36dc5256080b4c2761f92847d1ea0d0fc2327f1bd3d355fdacd3a1054a",
+      "size_bytes": 45161,
       "source_id": "kodiak-long-haul-readiness-2026-09-08",
       "source_url": "https://investors.kodiak.ai/news-releases/news-release-details/kodiak-ai-track-year-end-driverless-long-haul-launch-safety-case",
       "verified_markers": [

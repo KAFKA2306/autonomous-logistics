@@ -44,9 +44,9 @@
       "operator_id": "gatik",
       "operator_name": "Gatik",
       "safety_observer_required": false,
-      "source_evidence_path": "raw/objects/293cd3af3599377d560989941a5fa81aabda0195d040b2c2fe347f4c10922cec.html",
+      "source_evidence_path": "raw/objects/a24d7f60b1151e41f9f1c597c6f5e11a40d5fe3599d705ec89a72d38d40eeff3.html",
       "source_id": "gatik-2026-08-25-scale",
-      "source_sha256": "293cd3af3599377d560989941a5fa81aabda0195d040b2c2fe347f4c10922cec",
+      "source_sha256": "a24d7f60b1151e41f9f1c597c6f5e11a40d5fe3599d705ec89a72d38d40eeff3",
       "source_url": "https://archive.gatik.ai/news/coverage/gatik-raises-200-million-series-d-led-by-qia-and-kdt-as-demand-for-driverless-commercial-freight-accelerates/",
       "system": "Gatik Driver",
       "vehicle_class": "freight-only autonomous trucks"
@@ -75,9 +75,9 @@
       "operator_id": "kodiak",
       "operator_name": "Kodiak AI",
       "safety_observer_required": false,
-      "source_evidence_path": "raw/objects/b4d0d6690f5d902bcb662ffe1d0a4a9b38de18cc91e1f901280acc417310f6be.html",
+      "source_evidence_path": "raw/objects/f42b63847debd211c73fb3ed14309e3b43724004e4612f710a94131b2acf69aa.html",
       "source_id": "kodiak-q2-2026",
-      "source_sha256": "b4d0d6690f5d902bcb662ffe1d0a4a9b38de18cc91e1f901280acc417310f6be",
+      "source_sha256": "f42b63847debd211c73fb3ed14309e3b43724004e4612f710a94131b2acf69aa",
       "source_url": "https://investors.kodiak.ai/news-releases/news-release-details/kodiak-ai-reports-second-quarter-2026-results-and-advances",
       "system": "Kodiak Driver",
       "vehicle_class": "Class 8 tractor-trailer"

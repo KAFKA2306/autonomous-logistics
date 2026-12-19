@@ -10,9 +10,9 @@
       "mode": "drone_package_delivery",
       "operation_status": "commercial",
       "operator_id": "ups-flight-forward",
-      "source_evidence_path": "raw/objects/d05d6079b371d314daeaa8348279ce0876f848d70da05db2eeb1543bd9f2b353.html",
+      "source_evidence_path": "raw/objects/481321370d5dcb5bd5a27ccfa4fa9d4fea6c1ed2b7b5fc859426cf4fef7f1936.html",
       "source_id": "faa-part135-package-delivery",
-      "source_sha256": "d05d6079b371d314daeaa8348279ce0876f848d70da05db2eeb1543bd9f2b353",
+      "source_sha256": "481321370d5dcb5bd5a27ccfa4fa9d4fea6c1ed2b7b5fc859426cf4fef7f1936",
       "source_url": "https://www.faa.gov/uas/advanced_operations/package_delivery_drone"
     },
     {
@@ -25,9 +25,9 @@
       "mode": "drone_package_delivery",
       "operation_status": "commercial",
       "operator_id": "wing-aviation",
-      "source_evidence_path": "raw/objects/13fcc496d3ca2c89d77c6d59939e0727e8e5ff07e83192093dd841c911b52835.html",
+      "source_evidence_path": "raw/objects/22373ba26408c1f3c240cb6a8ffa0637956fabb4b1a472617303518aadd2b619.html",
       "source_id": "wing-christiansburg-commercial-start-2019",
-      "source_sha256": "13fcc496d3ca2c89d77c6d59939e0727e8e5ff07e83192093dd841c911b52835",
+      "source_sha256": "22373ba26408c1f3c240cb6a8ffa0637956fabb4b1a472617303518aadd2b619",
       "source_url": "https://wing.com/news/wing-launches-americas-first-commercial"
     },
     {
@@ -40,9 +40,9 @@
       "mode": "drone_package_delivery",
       "operation_status": "commercial",
       "operator_id": "amazon-prime-air",
-      "source_evidence_path": "raw/objects/d05d6079b371d314daeaa8348279ce0876f848d70da05db2eeb1543bd9f2b353.html",
+      "source_evidence_path": "raw/objects/481321370d5dcb5bd5a27ccfa4fa9d4fea6c1ed2b7b5fc859426cf4fef7f1936.html",
       "source_id": "faa-part135-package-delivery",
-      "source_sha256": "d05d6079b371d314daeaa8348279ce0876f848d70da05db2eeb1543bd9f2b353",
+      "source_sha256": "481321370d5dcb5bd5a27ccfa4fa9d4fea6c1ed2b7b5fc859426cf4fef7f1936",
       "source_url": "https://www.faa.gov/uas/advanced_operations/package_delivery_drone"
     },
     {
@@ -55,9 +55,9 @@
       "mode": "drone_package_delivery",
       "operation_status": "commercial",
       "operator_id": "wing-aviation",
-      "source_evidence_path": "raw/objects/70454917902a95fb812d980bc5580a4dcb6416419f5bcf36f9a59878c8e8f233.html",
+      "source_evidence_path": "raw/objects/69dfef295b170b8ce7ea266afcf2f8429c031eb83056e5773aeea9b92cdafeb7.html",
       "source_id": "wing-dfw-commercial-start-2022",
-      "source_sha256": "70454917902a95fb812d980bc5580a4dcb6416419f5bcf36f9a59878c8e8f233",
+      "source_sha256": "69dfef295b170b8ce7ea266afcf2f8429c031eb83056e5773aeea9b92cdafeb7",
       "source_url": "https://wing.com/news/wing-celebrates-3-years-of-drone-delivery-in-dfw"
     },
     {
@@ -70,9 +70,9 @@
       "mode": "drone_package_delivery",
       "operation_status": "commercial",
       "operator_id": "zipline",
-      "source_evidence_path": "raw/objects/d05d6079b371d314daeaa8348279ce0876f848d70da05db2eeb1543bd9f2b353.html",
+      "source_evidence_path": "raw/objects/481321370d5dcb5bd5a27ccfa4fa9d4fea6c1ed2b7b5fc859426cf4fef7f1936.html",
       "source_id": "faa-part135-package-delivery",
-      "source_sha256": "d05d6079b371d314daeaa8348279ce0876f848d70da05db2eeb1543bd9f2b353",
+      "source_sha256": "481321370d5dcb5bd5a27ccfa4fa9d4fea6c1ed2b7b5fc859426cf4fef7f1936",
       "source_url": "https://www.faa.gov/uas/advanced_operations/package_delivery_drone"
     },
     {
@@ -87,9 +87,9 @@
       "mode": "drone_package_delivery",
       "operation_status": "commercial",
       "operator_id": "causey-aviation-unmanned",
-      "source_evidence_path": "raw/objects/d05d6079b371d314daeaa8348279ce0876f848d70da05db2eeb1543bd9f2b353.html",
+      "source_evidence_path": "raw/objects/481321370d5dcb5bd5a27ccfa4fa9d4fea6c1ed2b7b5fc859426cf4fef7f1936.html",
       "source_id": "faa-part135-package-delivery",
-      "source_sha256": "d05d6079b371d314daeaa8348279ce0876f848d70da05db2eeb1543bd9f2b353",
+      "source_sha256": "481321370d5dcb5bd5a27ccfa4fa9d4fea6c1ed2b7b5fc859426cf4fef7f1936",
       "source_url": "https://www.faa.gov/uas/advanced_operations/package_delivery_drone"
     },
     {
@@ -102,9 +102,9 @@
       "operation_status": "commercial",
       "operator_id": "causey-aviation-unmanned",
       "recipient_scope": "consumer homes in the U.S.",
-      "source_evidence_path": "raw/objects/4978ef8290e67ecf04ce04c0dacdf6f1818cd79dcc0a53c23425b2e70ea3ef7e.html",
+      "source_evidence_path": "raw/objects/03949038966e58252d6031e8d60c446a04a514319c578efb941640be0ea23bda.html",
       "source_id": "faa-ipa-causey-operations",
-      "source_sha256": "4978ef8290e67ecf04ce04c0dacdf6f1818cd79dcc0a53c23425b2e70ea3ef7e",
+      "source_sha256": "03949038966e58252d6031e8d60c446a04a514319c578efb941640be0ea23bda",
       "source_url": "https://www.faa.gov/uas/programs_partnerships/ipa"
     },
     {
@@ -118,9 +118,9 @@
       "mode": "drone_package_delivery",
       "operation_status": "commercial",
       "operator_id": "droneup",
-      "source_evidence_path": "raw/objects/d05d6079b371d314daeaa8348279ce0876f848d70da05db2eeb1543bd9f2b353.html",
+      "source_evidence_path": "raw/objects/481321370d5dcb5bd5a27ccfa4fa9d4fea6c1ed2b7b5fc859426cf4fef7f1936.html",
       "source_id": "faa-part135-package-delivery",
-      "source_sha256": "d05d6079b371d314daeaa8348279ce0876f848d70da05db2eeb1543bd9f2b353",
+      "source_sha256": "481321370d5dcb5bd5a27ccfa4fa9d4fea6c1ed2b7b5fc859426cf4fef7f1936",
       "source_url": "https://www.faa.gov/uas/advanced_operations/package_delivery_drone"
     },
     {
@@ -134,9 +134,9 @@
       "operation_status": "commercial",
       "operator_id": "wing-aviation",
       "partner": "Walmart",
-      "source_evidence_path": "raw/objects/05aac5b0fe53fc0a969ff014f700b00964bbae3c428b001f26f02ced01e4d285.html",
+      "source_evidence_path": "raw/objects/139b6c31df16847be292610bb1e37a91bcc169365befade7344b4e1f814e0dae.html",
       "source_id": "wing-atlanta-commercial-start-2025",
-      "source_sha256": "05aac5b0fe53fc0a969ff014f700b00964bbae3c428b001f26f02ced01e4d285",
+      "source_sha256": "139b6c31df16847be292610bb1e37a91bcc169365befade7344b4e1f814e0dae",
       "source_url": "https://wing.com/news/wing-walmart-metro-atlanta-drone-delivery-launch"
     },
     {
@@ -154,9 +154,9 @@
       "operation_status": "regulatory_authorization",
       "operator_id": "zipline",
       "prior_max_operations_per_day": 100,
-      "source_evidence_path": "raw/objects/e1919d3be50c1a72afb10dcc6e65b55a9b06fd78aa9af7908c8d6e7ccd053be0.html",
+      "source_evidence_path": "raw/objects/67ecc52792662a7bd88d5cfe006cab746d2fc1b237f5a3824aeb2fc41fc99690.html",
       "source_id": "faa-nepa-drone-operations",
-      "source_sha256": "e1919d3be50c1a72afb10dcc6e65b55a9b06fd78aa9af7908c8d6e7ccd053be0",
+      "source_sha256": "67ecc52792662a7bd88d5cfe006cab746d2fc1b237f5a3824aeb2fc41fc99690",
       "source_url": "https://www.faa.gov/uas/advanced_operations/nepa_and_drones"
     },
     {
@@ -170,9 +170,9 @@
       "operation_status": "commercial",
       "operator_id": "wing-aviation",
       "partner": "Walmart",
-      "source_evidence_path": "raw/objects/99e60cd605a41402b1b73c2e6319e0ad66271b047cfd37b82974977926acf921.html",
+      "source_evidence_path": "raw/objects/1b0872ac462dfc4970f63f1939c2982dee41a127f9e4c32d2a2e596da709bba2.html",
       "source_id": "wing-houston-commercial-start-2026",
-      "source_sha256": "99e60cd605a41402b1b73c2e6319e0ad66271b047cfd37b82974977926acf921",
+      "source_sha256": "1b0872ac462dfc4970f63f1939c2982dee41a127f9e4c32d2a2e596da709bba2",
       "source_url": "https://wing.com/news/greater-houston-kicks-off-walmart-wing-expansion-year"
     },
     {
@@ -188,9 +188,9 @@
       "partner": "Papa Johns",
       "pilot_scope": "initial pilot program",
       "service_channel": "Wing app",
-      "source_evidence_path": "raw/objects/c4d046c7de71f0aac803661f9af43e16203f9f73624ab6181842f7669b748a50.html",
+      "source_evidence_path": "raw/objects/cad2e8cd6165236a94037f9689eec3c85cb0bc9fbb2d1236bdec8083ecede848.html",
       "source_id": "wing-charlotte-papa-johns-commercial-pilot-2026",
-      "source_sha256": "c4d046c7de71f0aac803661f9af43e16203f9f73624ab6181842f7669b748a50",
+      "source_sha256": "cad2e8cd6165236a94037f9689eec3c85cb0bc9fbb2d1236bdec8083ecede848",
       "source_url": "https://wing.com/news/wing-papa-johns-fresh-hot-drone-deliveries"
     },
     {
@@ -207,9 +207,9 @@
       "mode": "drone_package_delivery",
       "operation_status": "commercial",
       "operator_id": "wing-aviation",
-      "source_evidence_path": "raw/objects/3436fcfbb94d3d0f6405c2122cc1596cca555aa2fbf68aa9a82d1c6c44310df3.html",
+      "source_evidence_path": "raw/objects/8d6feb3b711b0119258c4590540c2916eff9a9f98ca86c72e5c6612ce5715432.html",
       "source_id": "wing-commercial-scale-2026",
-      "source_sha256": "3436fcfbb94d3d0f6405c2122cc1596cca555aa2fbf68aa9a82d1c6c44310df3",
+      "source_sha256": "8d6feb3b711b0119258c4590540c2916eff9a9f98ca86c72e5c6612ce5715432",
       "source_url": "https://wing.com/news/wing-and-walmart-seven-new-markets-drone-delivery"
     },
     {
@@ -222,9 +222,9 @@
       "mode": "drone_package_delivery",
       "operation_status": "commercial",
       "operator_id": "zipline",
-      "source_evidence_path": "raw/objects/4ead5b9a5ea196dcd1ca92efd84a1f0975354159d5aa1e01254e3ac6882619e1.html",
+      "source_evidence_path": "raw/objects/0838d5c1d528577301071bae198efdd62d0d8fc5800ae1cd0a36804e7f7eb371.html",
       "source_id": "zipline-commercial-scale-2026",
-      "source_sha256": "4ead5b9a5ea196dcd1ca92efd84a1f0975354159d5aa1e01254e3ac6882619e1",
+      "source_sha256": "0838d5c1d528577301071bae198efdd62d0d8fc5800ae1cd0a36804e7f7eb371",
       "source_url": "https://www.zipline.com/newsroom/zipline-accelerates-u-s-growth-with-13x-marketplace-expansion-new-leadership-hires-and-launches-in-austin-and-cleveland",
       "us_flight_share_approx": 0.7,
       "us_flight_share_qualifier": "roughly"
@@ -238,9 +238,9 @@
       "operation_status": "regulatory_authorization",
       "operator_id": "doordash-air",
       "operator_name": "DoorDash Air / DoorDash Labs",
-      "source_evidence_path": "raw/objects/b0f06d499819d49b5fd3d65da87d349b6f7e8a7d23755b63655150385c65a9f0.html",
+      "source_evidence_path": "raw/objects/822241c55b31d635543e68ae6d2c0eed5be7db9f253302509a7e00e11187c4cb.html",
       "source_id": "doordash-air-part135-2026",
-      "source_sha256": "b0f06d499819d49b5fd3d65da87d349b6f7e8a7d23755b63655150385c65a9f0",
+      "source_sha256": "822241c55b31d635543e68ae6d2c0eed5be7db9f253302509a7e00e11187c4cb",
       "source_url": "https://about.doordash.com/en-us/news/doordash-air"
     },
     {
@@ -254,9 +254,9 @@
       "mode": "drone_package_delivery",
       "operation_status": "commercial",
       "operator_id": "zipline",
-      "source_evidence_path": "raw/objects/138ee20189099f6450c6991111b307b5cb4467237a203ebcc93f82b10a80fc6d.html",
+      "source_evidence_path": "raw/objects/6d5d7e92f3393d9c7daa9f26c596f32d056d3143277a96da5792f0b75eef59a8.html",
       "source_id": "uber-zipline-partnership-2026",
-      "source_sha256": "138ee20189099f6450c6991111b307b5cb4467237a203ebcc93f82b10a80fc6d",
+      "source_sha256": "6d5d7e92f3393d9c7daa9f26c596f32d056d3143277a96da5792f0b75eef59a8",
       "source_url": "https://investor.uber.com/news-events/news/press-release-details/2026/Uber-and-Zipline-Partner-to-Bring-Drone-Delivery-to-Millions-of-Americans/default.aspx"
     },
     {
@@ -270,9 +270,9 @@
       "mode": "drone_package_delivery",
       "operation_status": "regulatory_authorization",
       "operator_id": "wing-aviation",
-      "source_evidence_path": "raw/objects/e1919d3be50c1a72afb10dcc6e65b55a9b06fd78aa9af7908c8d6e7ccd053be0.html",
+      "source_evidence_path": "raw/objects/67ecc52792662a7bd88d5cfe006cab746d2fc1b237f5a3824aeb2fc41fc99690.html",
       "source_id": "faa-nepa-drone-operations",
-      "source_sha256": "e1919d3be50c1a72afb10dcc6e65b55a9b06fd78aa9af7908c8d6e7ccd053be0",
+      "source_sha256": "67ecc52792662a7bd88d5cfe006cab746d2fc1b237f5a3824aeb2fc41fc99690",
       "source_url": "https://www.faa.gov/uas/advanced_operations/nepa_and_drones"
     },
     {
@@ -304,9 +304,9 @@
       "mode": "autonomous_trucking",
       "operation_status": "commercial_driverless",
       "operator_id": "aurora",
-      "source_evidence_path": "raw/objects/48d7bf32ab38e224722c3c6e257fc10eb26eafe18c4b33241ede7c3535d3c8b7.html",
+      "source_evidence_path": "raw/objects/ce8d860b47991dff0e6ff63bf5738f8aa6bfe65dfc4c0e9367cc7687918bac9a.html",
       "source_id": "aurora-q2-2026",
-      "source_sha256": "48d7bf32ab38e224722c3c6e257fc10eb26eafe18c4b33241ede7c3535d3c8b7",
+      "source_sha256": "ce8d860b47991dff0e6ff63bf5738f8aa6bfe65dfc4c0e9367cc7687918bac9a",
       "source_url": "https://ir.aurora.tech/sec-filings/all-sec-filings/content/0001828108-26-000075/aurora26q2shareholderlet.htm"
     },
     {
@@ -323,9 +323,9 @@
       "mode": "autonomous_trucking",
       "operation_status": "commercial_driverless",
       "operator_id": "gatik",
-      "source_evidence_path": "raw/objects/e9a5b87ba57ae085dc64ee1056d3ca3d0fb76ad524f2f40d4c9ed79825b8fe31.html",
+      "source_evidence_path": "raw/objects/7b2b33fd49b3ca9d65d4a9940cf517f1028d39048dc41dd8392e0315deb3d798.html",
       "source_id": "gatik-2026-scale",
-      "source_sha256": "e9a5b87ba57ae085dc64ee1056d3ca3d0fb76ad524f2f40d4c9ed79825b8fe31",
+      "source_sha256": "7b2b33fd49b3ca9d65d4a9940cf517f1028d39048dc41dd8392e0315deb3d798",
       "source_url": "https://archive.gatik.ai/news/press-releases/gatik-becomes-first-us-company-to-operate-fully-driverless-trucks-at-scale-for-commercial-deliveries/"
     },
     {
@@ -339,9 +339,9 @@
       "on_time_delivery_rate": 0.99,
       "operation_status": "commercial_driverless",
       "operator_id": "gatik",
-      "source_evidence_path": "raw/objects/a24d7f60b1151e41f9f1c597c6f5e11a40d5fe3599d705ec89a72d38d40eeff3.html",
+      "source_evidence_path": "raw/objects/77d0297fb9728d903deccd02c044bc623cc360586db60895a00678e66b200d0e.html",
       "source_id": "gatik-2026-08-25-scale",
-      "source_sha256": "a24d7f60b1151e41f9f1c597c6f5e11a40d5fe3599d705ec89a72d38d40eeff3",
+      "source_sha256": "77d0297fb9728d903deccd02c044bc623cc360586db60895a00678e66b200d0e",
       "source_url": "https://archive.gatik.ai/news/coverage/gatik-raises-200-million-series-d-led-by-qia-and-kdt-as-demand-for-driverless-commercial-freight-accelerates/"
     },
     {
@@ -353,9 +353,9 @@
       "mode": "autonomous_trucking",
       "operation_status": "commercial_driverless",
       "operator_id": "kodiak",
-      "source_evidence_path": "raw/objects/91b2d1d3dad714c182864131468600a046381bd5582c0043f0d9a2b575133789.html",
+      "source_evidence_path": "raw/objects/9071998cbc706a70f41e71c0911dac62f6a2dc1acc2601a33051e3d27caa31a2.html",
       "source_id": "kodiak-atlas-commercial-start-2025",
-      "source_sha256": "91b2d1d3dad714c182864131468600a046381bd5582c0043f0d9a2b575133789",
+      "source_sha256": "9071998cbc706a70f41e71c0911dac62f6a2dc1acc2601a33051e3d27caa31a2",
       "source_url": "https://kodiak.ai/news/kodiak-delivers-customer-owned-autonomous-robotrucks-to-atlas"
     },
     {
@@ -368,9 +368,9 @@
       "mode": "autonomous_trucking",
       "operation_status": "commercial_driverless",
       "operator_id": "kodiak",
-      "source_evidence_path": "raw/objects/91b2d1d3dad714c182864131468600a046381bd5582c0043f0d9a2b575133789.html",
+      "source_evidence_path": "raw/objects/9071998cbc706a70f41e71c0911dac62f6a2dc1acc2601a33051e3d27caa31a2.html",
       "source_id": "kodiak-atlas-commercial-start-2025",
-      "source_sha256": "91b2d1d3dad714c182864131468600a046381bd5582c0043f0d9a2b575133789",
+      "source_sha256": "9071998cbc706a70f41e71c0911dac62f6a2dc1acc2601a33051e3d27caa31a2",
       "source_url": "https://kodiak.ai/news/kodiak-delivers-customer-owned-autonomous-robotrucks-to-atlas"
     },
     {
@@ -390,9 +390,9 @@
       "operation_status": "commercial_driverless",
       "operator_id": "kodiak",
       "service_availability": "up to 24/7",
-      "source_evidence_path": "raw/objects/e6c930af6ee2dad8487118ea7c0b8588175b80ac8b2132357273ecc108893f93.html",
+      "source_evidence_path": "raw/objects/dd8361d56227b5a84c868394f6bdff8a8dba0978e5c32b012d274e1eec3b15b6.html",
       "source_id": "kodiak-2025-commercial",
-      "source_sha256": "e6c930af6ee2dad8487118ea7c0b8588175b80ac8b2132357273ecc108893f93",
+      "source_sha256": "dd8361d56227b5a84c868394f6bdff8a8dba0978e5c32b012d274e1eec3b15b6",
       "source_url": "https://kodiak.ai/news/kodiak-delivers-two-additional-driverless-trucks"
     },
     {
@@ -445,9 +445,9 @@
       "operation_status": "commercial",
       "operator_id": "kodiak",
       "roundtrips_per_week": 4,
-      "source_evidence_path": "raw/objects/0583d48b053ce84401b3c3f914f319d172780bb0fed3ed9b380a164eff35df97.html",
+      "source_evidence_path": "raw/objects/4dc1e5df2ef71106d57d92e470cad39a8b0cf598be24f7006e4a82821fa7e229.html",
       "source_id": "kodiak-roehl-commercial-2026",
-      "source_sha256": "0583d48b053ce84401b3c3f914f319d172780bb0fed3ed9b380a164eff35df97",
+      "source_sha256": "4dc1e5df2ef71106d57d92e470cad39a8b0cf598be24f7006e4a82821fa7e229",
       "source_url": "https://kodiak.ai/news/roehl-transport-autonomous-freight"
     },
     {
@@ -457,9 +457,9 @@
       "mode": "autonomous_trucking",
       "operation_status": "commercial_driverless",
       "operator_id": "kodiak",
-      "source_evidence_path": "raw/objects/f42b63847debd211c73fb3ed14309e3b43724004e4612f710a94131b2acf69aa.html",
+      "source_evidence_path": "raw/objects/8e5d7e0f5d7e637251246ef7345d19ea5f1fb68fb19cce1a67fbf954351f4b43.html",
       "source_id": "kodiak-q2-2026",
-      "source_sha256": "f42b63847debd211c73fb3ed14309e3b43724004e4612f710a94131b2acf69aa",
+      "source_sha256": "8e5d7e0f5d7e637251246ef7345d19ea5f1fb68fb19cce1a67fbf954351f4b43",
       "source_url": "https://investors.kodiak.ai/news-releases/news-release-details/kodiak-ai-reports-second-quarter-2026-results-and-advances"
     },
     {
@@ -472,9 +472,9 @@
       "operation_status": "commercial_driverless",
       "operator_id": "kodiak",
       "simultaneous_loadout_points": 2,
-      "source_evidence_path": "raw/objects/f42b63847debd211c73fb3ed14309e3b43724004e4612f710a94131b2acf69aa.html",
+      "source_evidence_path": "raw/objects/8e5d7e0f5d7e637251246ef7345d19ea5f1fb68fb19cce1a67fbf954351f4b43.html",
       "source_id": "kodiak-q2-2026",
-      "source_sha256": "f42b63847debd211c73fb3ed14309e3b43724004e4612f710a94131b2acf69aa",
+      "source_sha256": "8e5d7e0f5d7e637251246ef7345d19ea5f1fb68fb19cce1a67fbf954351f4b43",
       "source_url": "https://investors.kodiak.ai/news-releases/news-release-details/kodiak-ai-reports-second-quarter-2026-results-and-advances"
     },
     {
@@ -540,9 +540,9 @@
       "operation_status": "testing",
       "operator_id": "droneup",
       "pilot_to_drone_ratio": "one-to-many",
-      "source_evidence_path": "raw/objects/323870cd007997afd92b9bbdeeead66f16e78da9110be03b6aebaf896007d734.html",
+      "source_evidence_path": "raw/objects/e97f34ce7535ec74fa17d443c1716055381bf336da59ed893c2fd614423f1eb0.html",
       "source_id": "droneup-capacity-test-2024",
-      "source_sha256": "323870cd007997afd92b9bbdeeead66f16e78da9110be03b6aebaf896007d734",
+      "source_sha256": "e97f34ce7535ec74fa17d443c1716055381bf336da59ed893c2fd614423f1eb0",
       "source_url": "https://www.droneup.com/news/droneup-achieves-500-deliveries-per-day",
       "test_context": "research and development facility capacity testing for commercial partners"
     }

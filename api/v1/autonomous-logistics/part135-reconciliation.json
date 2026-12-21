@@ -14,10 +14,10 @@
       "operator_id": "doordash-air",
       "operator_name": "DoorDash Air / DoorDash Labs",
       "operator_source_id": "doordash-air-part135-2026",
-      "operator_source_sha256": "822241c55b31d635543e68ae6d2c0eed5be7db9f253302509a7e00e11187c4cb",
+      "operator_source_sha256": "a20a00d6704a8933d960b40cbc2ebe5918252ea1e7aa165c065002280363e627",
       "operator_source_url": "https://about.doordash.com/en-us/news/doordash-air"
     }
   ],
-  "retrieved_at": "2026-12-19T00:51:26.546928+00:00",
+  "retrieved_at": "2026-12-21T21:16:05.665995+00:00",
   "schema_version": 1
 }

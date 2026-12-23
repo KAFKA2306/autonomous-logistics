@@ -238,9 +238,9 @@
       "operation_status": "regulatory_authorization",
       "operator_id": "doordash-air",
       "operator_name": "DoorDash Air / DoorDash Labs",
-      "source_evidence_path": "raw/objects/a20a00d6704a8933d960b40cbc2ebe5918252ea1e7aa165c065002280363e627.html",
+      "source_evidence_path": "raw/objects/aa32a929b1b4913352509fd93e1983ceefb362fdbf78d1899f03fcd8ce34e791.html",
       "source_id": "doordash-air-part135-2026",
-      "source_sha256": "a20a00d6704a8933d960b40cbc2ebe5918252ea1e7aa165c065002280363e627",
+      "source_sha256": "aa32a929b1b4913352509fd93e1983ceefb362fdbf78d1899f03fcd8ce34e791",
       "source_url": "https://about.doordash.com/en-us/news/doordash-air"
     },
     {
@@ -254,9 +254,9 @@
       "mode": "drone_package_delivery",
       "operation_status": "commercial",
       "operator_id": "zipline",
-      "source_evidence_path": "raw/objects/f0f80a629fb343a5f4f94caca6cfac8d6c6f9165abe2c53f1ef1a4c903a91e86.html",
+      "source_evidence_path": "raw/objects/967436367f556be1a0edb4a18378e4867c0b4145ca6a7db6cc6173ad988c8cc5.html",
       "source_id": "uber-zipline-partnership-2026",
-      "source_sha256": "f0f80a629fb343a5f4f94caca6cfac8d6c6f9165abe2c53f1ef1a4c903a91e86",
+      "source_sha256": "967436367f556be1a0edb4a18378e4867c0b4145ca6a7db6cc6173ad988c8cc5",
       "source_url": "https://investor.uber.com/news-events/news/press-release-details/2026/Uber-and-Zipline-Partner-to-Bring-Drone-Delivery-to-Millions-of-Americans/default.aspx"
     },
     {
@@ -323,9 +323,9 @@
       "mode": "autonomous_trucking",
       "operation_status": "commercial_driverless",
       "operator_id": "gatik",
-      "source_evidence_path": "raw/objects/186a422418af331f73f4dc21bf3b7a70c76d17694e0dc6ce5e55ba46d1ce7202.html",
+      "source_evidence_path": "raw/objects/41d3b591dac2ce325d9bf6c94094351af8e7523d2436818aeed38a856c93e327.html",
       "source_id": "gatik-2026-scale",
-      "source_sha256": "186a422418af331f73f4dc21bf3b7a70c76d17694e0dc6ce5e55ba46d1ce7202",
+      "source_sha256": "41d3b591dac2ce325d9bf6c94094351af8e7523d2436818aeed38a856c93e327",
       "source_url": "https://archive.gatik.ai/news/press-releases/gatik-becomes-first-us-company-to-operate-fully-driverless-trucks-at-scale-for-commercial-deliveries/"
     },
     {
@@ -339,9 +339,9 @@
       "on_time_delivery_rate": 0.99,
       "operation_status": "commercial_driverless",
       "operator_id": "gatik",
-      "source_evidence_path": "raw/objects/b2e5e845c6e10cdb92b138bc2369441d3719454155b8458eca9c72fb7b2ddb4b.html",
+      "source_evidence_path": "raw/objects/c9d455cb708be1212040df08a7e773f48cf4cf9b8f89c564845dffa5a2a83600.html",
       "source_id": "gatik-2026-08-25-scale",
-      "source_sha256": "b2e5e845c6e10cdb92b138bc2369441d3719454155b8458eca9c72fb7b2ddb4b",
+      "source_sha256": "c9d455cb708be1212040df08a7e773f48cf4cf9b8f89c564845dffa5a2a83600",
       "source_url": "https://archive.gatik.ai/news/coverage/gatik-raises-200-million-series-d-led-by-qia-and-kdt-as-demand-for-driverless-commercial-freight-accelerates/"
     },
     {
@@ -353,9 +353,9 @@
       "mode": "autonomous_trucking",
       "operation_status": "commercial_driverless",
       "operator_id": "kodiak",
-      "source_evidence_path": "raw/objects/137336426803c09ddbc79aa5ae60090c13e9a78dd2789560bd4ad39f88dc1077.html",
+      "source_evidence_path": "raw/objects/f2e2cc9fc5a7dfc03930e663d39674cea73ca24f97d59fdd333cd16519142554.html",
       "source_id": "kodiak-atlas-commercial-start-2025",
-      "source_sha256": "137336426803c09ddbc79aa5ae60090c13e9a78dd2789560bd4ad39f88dc1077",
+      "source_sha256": "f2e2cc9fc5a7dfc03930e663d39674cea73ca24f97d59fdd333cd16519142554",
       "source_url": "https://kodiak.ai/news/kodiak-delivers-customer-owned-autonomous-robotrucks-to-atlas"
     },
     {
@@ -368,9 +368,9 @@
       "mode": "autonomous_trucking",
       "operation_status": "commercial_driverless",
       "operator_id": "kodiak",
-      "source_evidence_path": "raw/objects/137336426803c09ddbc79aa5ae60090c13e9a78dd2789560bd4ad39f88dc1077.html",
+      "source_evidence_path": "raw/objects/f2e2cc9fc5a7dfc03930e663d39674cea73ca24f97d59fdd333cd16519142554.html",
       "source_id": "kodiak-atlas-commercial-start-2025",
-      "source_sha256": "137336426803c09ddbc79aa5ae60090c13e9a78dd2789560bd4ad39f88dc1077",
+      "source_sha256": "f2e2cc9fc5a7dfc03930e663d39674cea73ca24f97d59fdd333cd16519142554",
       "source_url": "https://kodiak.ai/news/kodiak-delivers-customer-owned-autonomous-robotrucks-to-atlas"
     },
     {
@@ -390,9 +390,9 @@
       "operation_status": "commercial_driverless",
       "operator_id": "kodiak",
       "service_availability": "up to 24/7",
-      "source_evidence_path": "raw/objects/4b2cf890c59d1f0fda261e610d958c7362f4d7ec24d00a6b26bab2422d423b42.html",
+      "source_evidence_path": "raw/objects/6b5fc90a36374d4f7aae47dcc6e011baf4663bb6cdc7320468b349b63a47d9b9.html",
       "source_id": "kodiak-2025-commercial",
-      "source_sha256": "4b2cf890c59d1f0fda261e610d958c7362f4d7ec24d00a6b26bab2422d423b42",
+      "source_sha256": "6b5fc90a36374d4f7aae47dcc6e011baf4663bb6cdc7320468b349b63a47d9b9",
       "source_url": "https://kodiak.ai/news/kodiak-delivers-two-additional-driverless-trucks"
     },
     {
@@ -445,9 +445,9 @@
       "operation_status": "commercial",
       "operator_id": "kodiak",
       "roundtrips_per_week": 4,
-      "source_evidence_path": "raw/objects/5b4b8123fc9d97289a482b3108cb09c55542acbab8c357b163d508703e0985f8.html",
+      "source_evidence_path": "raw/objects/88b8270666d029dacb472a4dd218942baf4933ca50fb33e7573f5f359a27b079.html",
       "source_id": "kodiak-roehl-commercial-2026",
-      "source_sha256": "5b4b8123fc9d97289a482b3108cb09c55542acbab8c357b163d508703e0985f8",
+      "source_sha256": "88b8270666d029dacb472a4dd218942baf4933ca50fb33e7573f5f359a27b079",
       "source_url": "https://kodiak.ai/news/roehl-transport-autonomous-freight"
     },
     {
@@ -540,9 +540,9 @@
       "operation_status": "testing",
       "operator_id": "droneup",
       "pilot_to_drone_ratio": "one-to-many",
-      "source_evidence_path": "raw/objects/93f8ddefb0f53fb670a12c8c1d98381af7affb3326cd5ef3007b74f64635aa51.html",
+      "source_evidence_path": "raw/objects/8c6a28a64f6a1c5ae59153e5ef5ed66349ab7b5d7697f1eb8b5de95b4255b1a8.html",
       "source_id": "droneup-capacity-test-2024",
-      "source_sha256": "93f8ddefb0f53fb670a12c8c1d98381af7affb3326cd5ef3007b74f64635aa51",
+      "source_sha256": "8c6a28a64f6a1c5ae59153e5ef5ed66349ab7b5d7697f1eb8b5de95b4255b1a8",
       "source_url": "https://www.droneup.com/news/droneup-achieves-500-deliveries-per-day",
       "test_context": "research and development facility capacity testing for commercial partners"
     }

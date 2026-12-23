@@ -44,9 +44,9 @@
       "operator_id": "gatik",
       "operator_name": "Gatik",
       "safety_observer_required": false,
-      "source_evidence_path": "raw/objects/b2e5e845c6e10cdb92b138bc2369441d3719454155b8458eca9c72fb7b2ddb4b.html",
+      "source_evidence_path": "raw/objects/c9d455cb708be1212040df08a7e773f48cf4cf9b8f89c564845dffa5a2a83600.html",
       "source_id": "gatik-2026-08-25-scale",
-      "source_sha256": "b2e5e845c6e10cdb92b138bc2369441d3719454155b8458eca9c72fb7b2ddb4b",
+      "source_sha256": "c9d455cb708be1212040df08a7e773f48cf4cf9b8f89c564845dffa5a2a83600",
       "source_url": "https://archive.gatik.ai/news/coverage/gatik-raises-200-million-series-d-led-by-qia-and-kdt-as-demand-for-driverless-commercial-freight-accelerates/",
       "system": "Gatik Driver",
       "vehicle_class": "freight-only autonomous trucks"
